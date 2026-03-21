@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Projeto Django – Sistema de Eventos
 
 ## Descrição
@@ -38,3 +39,6 @@ eventos/
 ├── requirements.txt
 ├── manage.py
 └── README.md
+=======
+# testerepos
+>>>>>>> 2587b21355e614880d44b495885b95ea10207a19
