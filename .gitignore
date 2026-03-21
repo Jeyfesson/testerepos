@@ -1,0 +1,14 @@
+# ambiente virtual
+venv/
+
+# variáveis de ambiente
+.env
+
+# cache do python
+__pycache__/
+
+# banco local do django
+db.sqlite3
+
+# arquivos compilados python
+*.pyc
