@@ -5,7 +5,38 @@
 Este projeto foi criado como atividade para aplicar boas práticas na estruturação de um projeto Django.
 
 O sistema simula o início de um sistema web de cadastro de eventos.
+# Django Eventos
 
+Projeto desenvolvido para a disciplina de desenvolvimento web utilizando Django.
+
+## Tecnologias utilizadas
+
+- Python
+- Django
+- Git
+- GitHub
+
+## Como executar o projeto
+
+1. Clonar o repositório
+
+git clone https://github.com/Jeyfesson/django-eventos
+
+2. Criar ambiente virtual
+
+python -m venv venv
+
+3. Ativar ambiente virtual
+
+venv\Scripts\activate
+
+4. Instalar dependências
+
+pip install -r requirements.txt
+
+5. Rodar o servidor
+
+python manage.py runserver
 ---
 
 # Etapa 1 – Respostas
